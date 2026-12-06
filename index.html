@@ -592,6 +592,7 @@
               <div class="station"><h5>PRIMERA SALIDA</h5><div class="time-list"><span class="time">04:50 lunes a viernes</span><span class="time">05:00 sábados</span></div></div>
               <div class="station"><h5>FRECUENCIA</h5><div class="time-list"><span class="time">Hora pico: cada 8 min</span><span class="time">Resto del día: cada 10 min</span><span class="time">Turno estudiantil: 06:20 por la Av. Luis Cordero</span></div></div>
               <div class="station"><h5>SALIDA Y LLEGADA</h5><div class="time-list"><span class="time">Salida: calle Antonio Tandazo y vía a CAME (Loreto)</span><span class="time">Pasa por Juan de Salinas unos 22 min después</span><span class="time">Llegada: playón frente a la cancha de San Sebastián, La Marín</span></div></div>
+              <div class="station"><h5>ÚLTIMAS UNIDADES</h5><div class="time-list"><span class="time">Desde Loreto: 18:00</span><span class="time">Desde La Marín hacia Loreto: 19:10</span></div></div>
             </div>
           </div>
         </div>
@@ -610,6 +611,7 @@
               <div class="station"><h5>PRIMERA SALIDA</h5><div class="time-list"><span class="time">04:57 · Jatumpungo</span><span class="time">04:57 · Selva Alegre (Conjunto Rosita Paredes)</span><span class="time">05:07 sábados</span></div></div>
               <div class="station"><h5>FRECUENCIA</h5><div class="time-list"><span class="time">Hora pico: cada 10 min</span><span class="time">Hora valle: cada 12 min</span></div></div>
               <div class="station"><h5>SALIDA Y LLEGADA</h5><div class="time-list"><span class="time">Salida: calle Atahualpa, iglesia de Jatumpungo</span><span class="time">Pasa por Juan de Salinas unos 20 min después (10 min desde Selva Alegre)</span><span class="time">Llegada: playón frente a la cancha de San Sebastián, La Marín</span></div></div>
+              <div class="station"><h5>ÚLTIMAS UNIDADES</h5><div class="time-list"><span class="time">Desde Jatumpungo: 18:00</span><span class="time">Desde La Marín hacia Jatumpungo: 19:00</span></div></div>
             </div>
           </div>
         </div>
@@ -643,7 +645,7 @@
           <div class="schedule">
             <div class="schedule-head"><h4>Horario y frecuencia</h4><span class="schedule-note">Ida y retorno</span></div>
             <div class="times">
-              <div class="station"><h5>SALIDA DE SANGOLQUÍ → PIFO → EL QUINCHE → CUSUBAMBA</h5><div class="time-list"><span class="time">Lunes a sábado: primera 04:00</span><span class="time">Domingo: primera 04:25</span><span class="time">Último turno: 18:30</span><span class="time">Parada: Av. Luis Cordero y Av. General Enríquez</span></div></div>
+              <div class="station"><h5>SALIDA DE SANGOLQUÍ → PIFO → EL QUINCHE → CUSUBAMBA</h5><div class="time-list"><span class="time">Lunes a sábado: primera 04:00</span><span class="time">Domingo: primera 04:25</span><span class="time">Última unidad desde Sangolquí: 19:00</span><span class="time">Parada: Av. Luis Cordero y Av. General Enríquez</span></div></div>
               <div class="station"><h5>RETORNO · CUSUBAMBA → EL QUINCHE → PIFO → SANGOLQUÍ</h5><div class="time-list"><span class="time">Primera unidad: 05:00</span><span class="time">Última unidad hacia el Valle: 19:45</span></div></div>
               <div class="station"><h5>FRECUENCIA</h5><div class="time-list"><span class="time">Hora pico: cada 20 min</span><span class="time">Hora valle: cada 30 min</span></div></div>
             </div>
@@ -1084,6 +1086,7 @@
     function opts(list){ return '<div class="pa-opts">' + list.map(o => '<button type="button" data-q="' + o + '">' + o + '</button>').join('') + '</div>'; }
     const MENU = ['🕒 Horarios','💲 Tarifas','🎓 Tarifa preferencial','❓ Preguntas frecuentes','📮 Buzón','📞 Contacto'];
     const FAQ = [
+      {p:'¿Hasta qué hora hay servicio?', k:['ultima unidad','ultimo bus','ultimo turno','hasta que hora','noche','tarde'], r:'🌙 Últimas unidades: <b>Loreto</b> sale de Loreto a las 18:00 y de La Marín hacia Loreto a las 19:10 · <b>Jatumpungo</b> sale de Jatumpungo a las 18:00 y de La Marín hacia Jatumpungo a las 19:00 · <b>El Quinche – Cusubamba</b> sale de Sangolquí a las 19:00 y regresa de Cusubamba a las 19:45.'},
       {p:'¿Desde qué hora hay servicio?', k:['primera salida','que hora empieza','desde que hora','madrugada','temprano'], r:'🕔 Primeras salidas: <b>Ruta D</b> Sangolquí → Pifo → El Quinche → Cusubamba desde las <b>04:00</b> (domingos 04:25); <b>Ruta A</b> Loreto desde las <b>04:50</b>; <b>Ruta B</b> Jatumpungo desde las <b>04:57</b>; <b>Ruta C</b> San Fernando desde las <b>05:00</b>. Todos los días.'},
       {p:'¿Cada cuánto pasa el bus?', k:['cada cuanto','frecuencia','cuanto se demora en pasar','intervalo'], r:'⏱️ <b>Loreto:</b> cada 8 min en hora pico y 10 min el resto del día · <b>Jatumpungo:</b> cada 10 min (12 min en hora valle) · <b>San Fernando:</b> cada 15 min · <b>Cusubamba (vía El Quinche):</b> cada 20 min en hora pico y 30 min en hora valle; último turno desde Sangolquí 18:30 y desde Cusubamba 19:45.'},
       {p:'¿Qué tarifa se cobra y quién la fija?', k:['quien fija','resolucion','normativa','alza','subio','incremento','cobraron de mas'], r:'💲 Cobramos solo la tarifa oficial de la <b>Resolución 020-DIR-2026-ANT</b> de la Agencia Nacional de Tránsito, vigente desde el <b>1 de agosto de 2026</b>. Si te cobraron de más, repórtalo en el buzón con la ruta, la unidad y la hora.'},
@@ -1283,5 +1286,16 @@
     }).catch(() => { $('esRutas').innerHTML = '<p class="es-empty">Estadística no disponible por el momento.</p>'; });
   })();
   </script>
+<script>
+  // QR de cada unidad: ?unidad=MP05#buzon deja seleccionada la unidad en el buzón
+  (function () {
+    var u = (new URLSearchParams(location.search).get('unidad') || '').toUpperCase().replace(/\s+/g, '');
+    var sel = document.getElementById('bzUnidad');
+    if (!u || !sel) return;
+    for (var i = 0; i < sel.options.length; i++) {
+      if (sel.options[i].text.toUpperCase() === u) { sel.selectedIndex = i; sel.dispatchEvent(new Event('change', {bubbles: true})); break; }
+    }
+  })();
+</script>
 </body>
 </html>
